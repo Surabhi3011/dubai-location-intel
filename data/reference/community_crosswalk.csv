@@ -1,121 +1,121 @@
 dld_area_id,dld_area_name,dm_community_id,dm_community_name,match_method,match_score,n_sales_5y,verified
-441,Al Barsha South Fourth,681,Al Barsha South Fourth,normalized_name,100.0,66229,true
-526,Business Bay,346,Business Bay,normalized_name,100.0,49574,true
-462,Madinat Al Mataar,521,Madinat Al Mataar,normalized_name,100.0,37864,true
-467,Wadi Al Safa 5,648,Wadi Al Safa 5,normalized_name,100.0,35859,true
-330,Marsa Dubai,392,Marsa Dubai,normalized_name,100.0,34662,true
-445,Jabal Ali First,591,Jabal Ali First,normalized_name,100.0,28516,true
-412,Al Merkadh,347,Al Merkadh,normalized_name,100.0,28474,true
-482,Hadaeq Sheikh Mohammed Bin Rashid,631,Hadaeq Sheikh Mohammed Bin Rashid,normalized_name,100.0,23924,true
-390,Burj Khalifa,345,Burj Khalifa,normalized_name,100.0,23818,true
-350,Al Thanyah Fifth,393,Al Thanyah Fifth,normalized_name,100.0,23248,true
-451,Al Hebiah Fifth,683,Al Hebiah Fifth,normalized_name,100.0,20244,true
-447,Al Khairan First,415,Al Kheeran First,manual,100.0,19867,true
-465,Wadi Al Safa 3,645,Wadi Al Safa 3,normalized_name,100.0,19760,true
-409,Al Barshaa South Third,673,Al Barsha South Third,fuzzy,97.67441860465115,19234,true
-435,Al Hebiah Fourth,682,Al Hebiah Fourth,normalized_name,100.0,16352,true
-485,Me'Aisem First,685,Me'aisem First,normalized_name,100.0,15448,true
-333,Madinat Dubai Almelaheyah,321,Madinat Dubai Al Melaheyah,manual,100.0,14974,true
-442,Al Barsha South Fifth,684,Al Barsha South Fifth,normalized_name,100.0,13971,true
-444,Al Hebiah First,674,Al Hebiah First,normalized_name,100.0,12738,true
-506,Al Yelayiss 1,921,Al Yalayis 1,fuzzy,90.9090909090909,12051,true
-505,Madinat Hind 4,914,Madinat Hind 4,normalized_name,100.0,11909,true
-343,Al Warsan First,621,Warsan First,fuzzy,88.88888888888889,11556,true
-507,Al Yelayiss 2,922,Al Yalayis 2,fuzzy,91.42857142857143,11361,true
-432,Palm Deira,101,Nakhlat Deira,manual,100.0,10986,true
-459,Dubai Investment Park Second,597,Dubai Investment Park Second,normalized_name,100.0,10977,true
-405,Bukadra,611,Bu Kadra,fuzzy,93.33333333333333,10947,true
-469,Al Yufrah 1,915,Al Yufrah 1,normalized_name,100.0,10883,true
-414,Al Barshaa South Second,672,Al Barsha South Second,fuzzy,97.77777777777777,10560,true
-410,Palm Jumeirah,381,Nakhlat Jumeira,manual,100.0,10401,true
-484,Nadd Hessa,626,Nadd Hessa,normalized_name,100.0,9924,true
-334,Al Jadaf,326,Al Jadaf,normalized_name,100.0,9730,true
-523,Al Hebiah Third,676,Al Hebiah Third,normalized_name,100.0,8967,true
-364,Al Wasl,343,Al Wasl,normalized_name,100.0,8909,true
-466,Wadi Al Safa 4,646,Wadi Al Safa 4,normalized_name,100.0,7985,true
-463,Wadi Al Safa 7,665,Wadi Al Safa 7,normalized_name,100.0,7698,true
-335,Nad Al Shiba First,618,Nadd Al Shiba First,normalized_name,100.0,7044,true
-464,Wadi Al Safa 2,643,Wadi Al Safa 2,normalized_name,100.0,6772,true
-478,Jabal Ali Industrial Second,518,Jabal Ali Industrial Second,normalized_name,100.0,5753,true
-452,Al Hebiah Second,675,Al Hebiah Second,normalized_name,100.0,4855,true
-483,Warsan Fourth,624,Warsan Fourth,normalized_name,100.0,4807,true
-458,Dubai Investment Park First,598,Dubai Investment Park First,normalized_name,100.0,4693,true
-351,Al Thanyah Third,388,Al Thanyah Third,normalized_name,100.0,4197,true
-376,Ras Al Khor Industrial First,612,Ras Al Khor Ind. First,normalized_name,100.0,3693,true
-531,Al Hebiah Sixth,677,Al Hebiah Sixth,normalized_name,100.0,3678,true
-370,Um Suqaim Third,366,Umm Suqeim Third,fuzzy,90.32258064516128,3492,true
-266,Al Satwa,334,Al Satwa,normalized_name,100.0,3179,true
-366,Al Kifaf,324,Al Kifaf,normalized_name,100.0,3175,true
-352,Al Thanayah Fourth,394,Al Thanyah Fourth,fuzzy,97.14285714285714,3147,true
-332,Zaabeel Second,337,Zaa'beel Second,normalized_name,100.0,2914,true
-453,Saih Shuaib 2,531,Saih Shuaib 2,normalized_name,100.0,2450,true
-331,Zaabeel First,325,Zaa'beel First,normalized_name,100.0,2375,true
-486,Me'Aisem Second,686,Me'aisem Second,normalized_name,100.0,2334,true
-284,Jabal Ali,591,Jabal Ali First,manual,100.0,2192,true
-411,Palm Jabal Ali,501,Nakhlat Jabal Ali,manual,100.0,2162,true
-480,Saih Shuaib 1,513,Saih Shuaib 1,normalized_name,100.0,2119,true
-317,Jumeirah First,332,Jumeira First,normalized_name,100.0,2027,true
-443,Al Thanyah First,383,Al Thanyah First,normalized_name,100.0,1845,true
-232,Mirdif,251,Mirdif,normalized_name,100.0,1843,true
-434,Wadi Al Safa 6,664,Wadi Al Safa 6,normalized_name,100.0,1829,true
-307,Al Safouh First,372,Al Safouh First,normalized_name,100.0,1542,true
-371,Al Safouh Second,382,Al Safouh Second,normalized_name,100.0,1499,true
-329,Trade Center Second,336,Trade Center Second,normalized_name,100.0,1044,true
+441,Al Barsha South Fourth,681,Al Barsha South Fourth,normalized_name,100.0,66303,true
+526,Business Bay,346,Business Bay,normalized_name,100.0,49556,true
+462,Madinat Al Mataar,521,Madinat Al Mataar,normalized_name,100.0,37947,true
+467,Wadi Al Safa 5,648,Wadi Al Safa 5,normalized_name,100.0,35880,true
+330,Marsa Dubai,392,Marsa Dubai,normalized_name,100.0,34555,true
+445,Jabal Ali First,591,Jabal Ali First,normalized_name,100.0,28568,true
+412,Al Merkadh,347,Al Merkadh,normalized_name,100.0,28442,true
+482,Hadaeq Sheikh Mohammed Bin Rashid,631,Hadaeq Sheikh Mohammed Bin Rashid,normalized_name,100.0,23920,true
+390,Burj Khalifa,345,Burj Khalifa,normalized_name,100.0,23735,true
+350,Al Thanyah Fifth,393,Al Thanyah Fifth,normalized_name,100.0,23229,true
+451,Al Hebiah Fifth,683,Al Hebiah Fifth,normalized_name,100.0,20307,true
+447,Al Khairan First,415,Al Kheeran First,manual,100.0,19845,true
+465,Wadi Al Safa 3,645,Wadi Al Safa 3,normalized_name,100.0,19831,true
+409,Al Barshaa South Third,673,Al Barsha South Third,fuzzy,97.67441860465115,19258,true
+435,Al Hebiah Fourth,682,Al Hebiah Fourth,normalized_name,100.0,16333,true
+485,Me'Aisem First,685,Me'aisem First,normalized_name,100.0,15485,true
+333,Madinat Dubai Almelaheyah,321,Madinat Dubai Al Melaheyah,manual,100.0,15045,true
+442,Al Barsha South Fifth,684,Al Barsha South Fifth,normalized_name,100.0,14034,true
+444,Al Hebiah First,674,Al Hebiah First,normalized_name,100.0,12796,true
+506,Al Yelayiss 1,921,Al Yalayis 1,fuzzy,90.9090909090909,12071,true
+505,Madinat Hind 4,914,Madinat Hind 4,normalized_name,100.0,11935,true
+343,Al Warsan First,621,Warsan First,fuzzy,88.88888888888889,11561,true
+507,Al Yelayiss 2,922,Al Yalayis 2,fuzzy,91.42857142857143,11388,true
+432,Palm Deira,101,Nakhlat Deira,manual,100.0,11006,true
+459,Dubai Investment Park Second,597,Dubai Investment Park Second,normalized_name,100.0,10984,true
+405,Bukadra,611,Bu Kadra,fuzzy,93.33333333333333,10977,true
+469,Al Yufrah 1,915,Al Yufrah 1,normalized_name,100.0,10922,true
+414,Al Barshaa South Second,672,Al Barsha South Second,fuzzy,97.77777777777777,10572,true
+410,Palm Jumeirah,381,Nakhlat Jumeira,manual,100.0,10388,true
+334,Al Jadaf,326,Al Jadaf,normalized_name,100.0,10172,true
+484,Nadd Hessa,626,Nadd Hessa,normalized_name,100.0,9938,true
+523,Al Hebiah Third,676,Al Hebiah Third,normalized_name,100.0,8978,true
+364,Al Wasl,343,Al Wasl,normalized_name,100.0,8916,true
+466,Wadi Al Safa 4,646,Wadi Al Safa 4,normalized_name,100.0,8002,true
+463,Wadi Al Safa 7,665,Wadi Al Safa 7,normalized_name,100.0,7696,true
+335,Nad Al Shiba First,618,Nadd Al Shiba First,normalized_name,100.0,7098,true
+464,Wadi Al Safa 2,643,Wadi Al Safa 2,normalized_name,100.0,6785,true
+478,Jabal Ali Industrial Second,518,Jabal Ali Industrial Second,normalized_name,100.0,5797,true
+483,Warsan Fourth,624,Warsan Fourth,normalized_name,100.0,4934,true
+452,Al Hebiah Second,675,Al Hebiah Second,normalized_name,100.0,4873,true
+458,Dubai Investment Park First,598,Dubai Investment Park First,normalized_name,100.0,4727,true
+351,Al Thanyah Third,388,Al Thanyah Third,normalized_name,100.0,4201,true
+376,Ras Al Khor Industrial First,612,Ras Al Khor Ind. First,normalized_name,100.0,3700,true
+531,Al Hebiah Sixth,677,Al Hebiah Sixth,normalized_name,100.0,3696,true
+370,Um Suqaim Third,366,Umm Suqeim Third,fuzzy,90.32258064516128,3495,true
+266,Al Satwa,334,Al Satwa,normalized_name,100.0,3203,true
+366,Al Kifaf,324,Al Kifaf,normalized_name,100.0,3182,true
+352,Al Thanayah Fourth,394,Al Thanyah Fourth,fuzzy,97.14285714285714,3149,true
+332,Zaabeel Second,337,Zaa'beel Second,normalized_name,100.0,2904,true
+453,Saih Shuaib 2,531,Saih Shuaib 2,normalized_name,100.0,2463,true
+331,Zaabeel First,325,Zaa'beel First,normalized_name,100.0,2377,true
+486,Me'Aisem Second,686,Me'aisem Second,normalized_name,100.0,2338,true
+284,Jabal Ali,591,Jabal Ali First,manual,100.0,2185,true
+411,Palm Jabal Ali,501,Nakhlat Jabal Ali,manual,100.0,2166,true
+480,Saih Shuaib 1,513,Saih Shuaib 1,normalized_name,100.0,2121,true
+317,Jumeirah First,332,Jumeira First,normalized_name,100.0,2024,true
+232,Mirdif,251,Mirdif,normalized_name,100.0,1845,true
+443,Al Thanyah First,383,Al Thanyah First,normalized_name,100.0,1842,true
+434,Wadi Al Safa 6,664,Wadi Al Safa 6,normalized_name,100.0,1825,true
+307,Al Safouh First,372,Al Safouh First,normalized_name,100.0,1549,true
+371,Al Safouh Second,382,Al Safouh Second,normalized_name,100.0,1486,true
+329,Trade Center Second,336,Trade Center Second,normalized_name,100.0,1045,true
 285,Nad Al Shiba,626,Nadd Hessa,manual,100.0,988,true
-510,Al Yelayiss 5,925,Al Yalayis 5,fuzzy,90.9090909090909,957,true
+510,Al Yelayiss 5,925,Al Yalayis 5,fuzzy,90.9090909090909,958,true
 340,Ghadeer Al tair,355,Ghadeer Al Tair,normalized_name,100.0,949,true
-449,Al Yufrah 2,919,Al Yufrah 2,normalized_name,100.0,926,true
-492,Al Rowaiyah First,812,Al Rowaiyah First,normalized_name,100.0,852,true
-312,Muhaisanah First,261,Muhaisnah First,fuzzy,96.7741935483871,706,true
-348,Al Goze Fourth,359,Al Qouz Fourth,manual,100.0,671,true
+492,Al Rowaiyah First,812,Al Rowaiyah First,normalized_name,100.0,947,true
+449,Al Yufrah 2,919,Al Yufrah 2,normalized_name,100.0,911,true
+312,Muhaisanah First,261,Muhaisnah First,fuzzy,96.7741935483871,704,true
+348,Al Goze Fourth,359,Al Qouz Fourth,manual,100.0,668,true
 341,Trade Center First,335,Trade Center First,normalized_name,100.0,597,true
 413,World Islands,303,World Islands,normalized_name,100.0,573,true
-375,Jumeirah Second,342,Jumeira Second,normalized_name,100.0,482,true
-233,Hor Al Anz,127,Hor Al Anz,normalized_name,100.0,417,true
-528,Al Yufrah 3,914,Madinat Hind 4,manual,100.0,389,true
-264,Nad Al Hamar,416,Nadd Al Hamar,normalized_name,100.0,330,true
-368,Al Barsha First,373,Al Barsha First,normalized_name,100.0,322,true
-455,Saih Shuaib 4,533,Saih Shuaib 4,normalized_name,100.0,321,true
-337,Nad Al Shiba Third,616,Nadd Al Shiba Third,normalized_name,100.0,307,true
-437,Al Kheeran,412,Al Kheeran,normalized_name,100.0,291,true
+375,Jumeirah Second,342,Jumeira Second,normalized_name,100.0,481,true
+233,Hor Al Anz,127,Hor Al Anz,normalized_name,100.0,419,true
+528,Al Yufrah 3,914,Madinat Hind 4,manual,100.0,370,true
+264,Nad Al Hamar,416,Nadd Al Hamar,normalized_name,100.0,331,true
+368,Al Barsha First,373,Al Barsha First,normalized_name,100.0,323,true
+455,Saih Shuaib 4,533,Saih Shuaib 4,normalized_name,100.0,318,true
+337,Nad Al Shiba Third,616,Nadd Al Shiba Third,normalized_name,100.0,299,true
+437,Al Kheeran,412,Al Kheeran,normalized_name,100.0,290,true
 300,Al Rashidiya,216,Al Rashidiya,normalized_name,100.0,285,true
 345,Al Warsan Third,811,Warsan Third,fuzzy,88.88888888888889,278,true
-527,Island 2,304,Jumeira Island 2,manual,100.0,260,true
-230,Abu Hail,126,Abu Hail,normalized_name,100.0,227,true
+527,Island 2,304,Jumeira Island 2,manual,100.0,258,true
+230,Abu Hail,126,Abu Hail,normalized_name,100.0,229,true
 276,Al Bada,333,Al Bada',normalized_name,100.0,198,true
 231,Al Mamzer,134,Al Mamzar,fuzzy,88.88888888888889,187,true
 374,Um Al Sheif,367,Umm Al Sheif,fuzzy,95.65217391304348,187,true
-382,Al Waheda,132,Al Wuheida,manual,100.0,176,true
+382,Al Waheda,132,Al Wuheida,manual,100.0,178,true
 396,Al Khawaneej First,281,Al Khwaneej First,fuzzy,97.14285714285714,170,true
 303,Um Suqaim First,356,Umm Suqeim First,fuzzy,90.32258064516128,165,true
-271,Al Karama,318,Al Karama,normalized_name,100.0,153,true
+271,Al Karama,318,Al Karama,normalized_name,100.0,155,true
 522,Hessyan First,511,Hessyan First,normalized_name,100.0,138,true
-338,Al Goze First,354,Al Qouz First,manual,100.0,119,true
-393,Al Barsha Second,376,Al Barsha Second,normalized_name,100.0,117,true
+338,Al Goze First,354,Al Qouz First,manual,100.0,121,true
+393,Al Barsha Second,376,Al Barsha Second,normalized_name,100.0,119,true
 395,Jabal Ali Industrial First,599,Jabal Ali Industrial First,normalized_name,100.0,115,true
-304,Um Suqaim Second,362,Umm Suqeim Second,fuzzy,90.9090909090909,111,true
-369,Al Barsha Third,375,Al Barsha Third,normalized_name,100.0,103,true
+304,Um Suqaim Second,362,Umm Suqeim Second,fuzzy,90.9090909090909,113,true
+369,Al Barsha Third,375,Al Barsha Third,normalized_name,100.0,102,true
 316,Al Mizhar First,262,Al Mizhar First,normalized_name,100.0,100,true
 362,Naif,118,Naif,normalized_name,100.0,93,true
 249,Al Muteena,123,Al Muteena,normalized_name,100.0,89,true
 323,Al Qusais Industrial Fifth,248,Al Qusais Ind. Fifth,normalized_name,100.0,89,true
-306,Al Twar Fourth,234,Al Twar Fourth,normalized_name,100.0,83,true
-240,Port Saeed,129,Port Saeed,normalized_name,100.0,80,true
-318,Jumeirah Third,352,Jumeira Third,normalized_name,100.0,80,true
+306,Al Twar Fourth,234,Al Twar Fourth,normalized_name,100.0,84,true
+240,Port Saeed,129,Port Saeed,normalized_name,100.0,81,true
+318,Jumeirah Third,352,Jumeira Third,normalized_name,100.0,81,true
 328,Al Jafliya,323,Al Jafiliya,fuzzy,95.23809523809523,78,true
 297,Al Warqa First,421,Al Warqa'a First,fuzzy,96.55172413793103,77,true
-267,Al Raffa,316,Al Raffa,normalized_name,100.0,72,true
+267,Al Raffa,316,Al Raffa,normalized_name,100.0,71,true
 298,Al Warqa Third,423,Al Warqa'a Third,fuzzy,96.55172413793103,71,true
+244,Al Murqabat,124,Al Muraqqabat,fuzzy,91.66666666666666,67,true
 315,Al Manara,363,Al Manara,normalized_name,100.0,67,true
-244,Al Murqabat,124,Al Muraqqabat,fuzzy,91.66666666666666,66,true
+367,Al Suq Al Kabeer,312,Al Souq Al Kabeer,fuzzy,96.96969696969697,65,true
 394,Al Mizhar Second,263,Al Mizhar Second,normalized_name,100.0,65,true
-367,Al Suq Al Kabeer,312,Al Souq Al Kabeer,fuzzy,96.96969696969697,64,true
 438,Al Ttay,284,Al Ttay,normalized_name,100.0,64,true
 339,Al Mararr,117,Al Murar,manual,100.0,63,true
-326,Um Hurair Second,315,Umm Hurair Second,fuzzy,96.96969696969697,59,true
+326,Um Hurair Second,315,Umm Hurair Second,fuzzy,96.96969696969697,60,true
 454,Saih Shuaib 3,532,Saih Shuaib 3,normalized_name,100.0,58,true
-278,Mankhool,317,Mankhool,normalized_name,100.0,55,true
 477,Mena Jabal Ali,594,Mena Jabal Ali,normalized_name,100.0,55,true
+278,Mankhool,317,Mankhool,normalized_name,100.0,54,true
 255,Rega Al Buteen,125,Riggat Al Buteen,manual,100.0,53,true
 269,Al Hamriya,313,Al Hamriya,normalized_name,100.0,50,true
 344,Al Warsan Second,622,Warsan Second,fuzzy,89.65517241379311,48,true
@@ -129,19 +129,19 @@ dld_area_id,dld_area_name,dm_community_id,dm_community_name,match_method,match_s
 311,Muhaisanah Third,244,Muhaisanah Third,normalized_name,100.0,41,true
 397,Al Khawaneej Second,282,Al Khwaneej Second,fuzzy,97.2972972972973,41,true
 322,Al Qusais Industrial Fourth,247,Al Qusais Ind. Fourth,normalized_name,100.0,39,true
-354,Al Warqa Second,422,Al Warqa'a Second,fuzzy,96.7741935483871,38,true
+354,Al Warqa Second,422,Al Warqa'a Second,fuzzy,96.7741935483871,39,true
 415,Al Barshaa South First,671,Al Barsha South First,fuzzy,97.67441860465115,36,true
 247,Al Khabeesi,128,Al Khabaisi,manual,100.0,35,true
 301,Al Nahda Second,241,Al Nahda Second,normalized_name,100.0,34,true
 398,Al Aweer First,711,Al Awir First,fuzzy,88.88888888888889,31,true
-310,Al Twar Second,227,Al Twar Second,normalized_name,100.0,30,true
 401,Wadi Al Amardi,271,Wadi Alamardi,fuzzy,96.2962962962963,30,true
-234,Hor Al Anz East,133,Hor Al Anz East,normalized_name,100.0,28,true
+234,Hor Al Anz East,133,Hor Al Anz East,normalized_name,100.0,29,true
+310,Al Twar Second,227,Al Twar Second,normalized_name,100.0,29,true
+235,Eyal Nasser,116,Ayal Nasir,manual,100.0,28,true
 299,Al Warqa Fourth,424,Al Warqa'a Fourth,fuzzy,96.7741935483871,28,true
-235,Eyal Nasser,116,Ayal Nasir,manual,100.0,27,true
 406,Nad Al Shiba Fourth,617,Nadd Al Shiba Fourth,normalized_name,100.0,27,true
-399,Al Aweer Second,721,Al Awir Second,fuzzy,89.65517241379311,26,true
 305,AL QUSAIS,232,Al Qusais,normalized_name,100.0,25,true
+399,Al Aweer Second,721,Al Awir Second,fuzzy,89.65517241379311,25,true
 378,Al Garhoud,214,Al Garhoud,normalized_name,100.0,24,true
 357,AL TWAR FIFTH,233,Al Twar Fifth,normalized_name,100.0,22,true
 355,Al Nahda First,231,Al Nahda First,normalized_name,100.0,21,true
@@ -173,11 +173,11 @@ dld_area_id,dld_area_name,dm_community_id,dm_community_name,match_method,match_s
 320,Al Qusais Industrial Second,243,Al Qusais Ind. Second,normalized_name,100.0,4,true
 363,Al Qusais Industrial First,242,Al Qusais Ind. First,normalized_name,100.0,4,true
 365,Al Hudaiba,322,Al Hudaiba,normalized_name,100.0,4,true
-504,Madinat Hind 3,913,Madinat Hind 3,normalized_name,100.0,4,true
 308,Al Goze Industrial First,364,Al Qouz Ind.first,manual,100.0,3,true
 349,Grayteesah,941,Grayteesah,normalized_name,100.0,3,true
 400,Al Eyas,283,Aleyas,fuzzy,92.3076923076923,3,true
 476,Jabal Ali Third,593,Jabal Ali Third,normalized_name,100.0,3,true
+504,Madinat Hind 3,913,Madinat Hind 3,normalized_name,100.0,3,true
 513,Madinat Latifa,961,Madinat Latifa,normalized_name,100.0,3,true
 471,Al Rowaiyah Third,814,Al Rowaiyah Third,normalized_name,100.0,2,true
 499,Al Maha,845,Al Maha,normalized_name,100.0,2,true
